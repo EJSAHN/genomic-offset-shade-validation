@@ -1,0 +1,240 @@
+{
+  "project_name": "coffee_cacao_canopy_genomic_offset",
+  "repo_slug": "genomic-offset-shade-validation",
+  "seed": 20261213,
+  "paths": {
+    "raw_dir": "data/raw",
+    "processed_dir": "data/processed",
+    "protocol_dir": "protocol",
+    "results_dir": "results",
+    "figures_dir": "figures",
+    "manuscript_dir": "manuscript",
+    "tmp_cache": "_tmp_cache",
+    "pylibs": "_pylibs"
+  },
+  "qc": {
+    "min_maf": 0.05,
+    "max_site_missing": 0.2,
+    "max_sample_missing": 0.25,
+    "n_neutral_pcs": 3,
+    "n_spatial_blocks_uganda": 5,
+    "n_spatial_blocks_costa_rica": 4,
+    "n_spatial_blocks_ethiopia": 6,
+    "n_permutations": 500,
+    "n_bootstraps": 500,
+    "rf_n_estimators": 200,
+    "rf_max_features": "sqrt",
+    "top_outlier_quantile": 0.9,
+    "lambda_grid": [
+      0.0001,
+      0.001,
+      0.01,
+      0.05,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "lambda_grid_extended": [
+      0.0001,
+      0.001,
+      0.01,
+      0.05,
+      0.1,
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0,
+      100.0,
+      100000.0
+    ],
+    "n_neg_control_shuffles": 999,
+    "n_cell_permutations": 9999,
+    "n_maf_random_draws": 10,
+    "n_synthetic_null_reps": 100
+  },
+  "canopy_design": {
+    "cover_grid_pct": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75
+    ],
+    "agronomic_max_cover_pct": 50.0,
+    "cap_grid_pct": [
+      30.0,
+      50.0,
+      80.0
+    ],
+    "baseline_cover_grid_pct": [
+      0.0,
+      15.0,
+      30.0,
+      50.0,
+      70.0
+    ],
+    "absolute_max_cover_pct": 80.0,
+    "hydro_regimes": [
+      "H0_water_neutral",
+      "H1_empirical_throughfall",
+      "H2_high_competition"
+    ],
+    "h2_multiplier": 1.5,
+    "bioclim_vars": [
+      "BIO1",
+      "BIO2",
+      "BIO4",
+      "BIO5",
+      "BIO6",
+      "BIO12",
+      "BIO14",
+      "BIO15",
+      "BIO17"
+    ],
+    "low_vif_vars": [
+      "BIO5",
+      "BIO6",
+      "BIO12",
+      "BIO14"
+    ]
+  },
+  "climate": {
+    "resolution": "5m",
+    "historical_urls": {
+      "bio": "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_5m_bio.zip",
+      "vapr": "https://geodata.ucdavis.edu/climate/worldclim/2_1/base/wc2.1_5m_vapr.zip"
+    },
+    "gcms": [
+      "ACCESS-CM2",
+      "MIROC6",
+      "MPI-ESM1-2-HR"
+    ],
+    "ssps": [
+      "ssp245",
+      "ssp585"
+    ],
+    "horizons": [
+      "2041-2060",
+      "2061-2080"
+    ],
+    "cmip6_url_template": "https://geodata.ucdavis.edu/cmip6/5m/{gcm}/{ssp}/wc2.1_5m_bioc_{gcm}_{ssp}_{horizon}.tif",
+    "ethiopia_study_centroids": {
+      "Gera": {
+        "lat": 7.75,
+        "lon": 36.25
+      },
+      "Gomma": {
+        "lat": 7.85,
+        "lon": 36.58
+      }
+    }
+  },
+  "genomic_sources": {
+    "coffea_canephora_uganda": {
+      "species": "Coffea canephora",
+      "common_name": "Robusta coffee",
+      "region": "Uganda (wild forest gradient)",
+      "canonical_doi": "10.5061/dryad.6t1g1jx0m",
+      "paper_doi": "10.1111/mec.16360",
+      "license": "CC0-1.0",
+      "mirror_note": "Official Dryad archive mirror on Zenodo record 5924003",
+      "files": {
+        "lfmm": {
+          "relpath": "genomics/uganda_canephora/Coffea_canephora.lfmm",
+          "url": "https://zenodo.org/api/records/5924003/files/Coffea_canephora.lfmm/content"
+        },
+        "env": {
+          "relpath": "genomics/uganda_canephora/Coffea_canephora.env",
+          "url": "https://zenodo.org/api/records/5924003/files/Coffea_canephora.env/content"
+        },
+        "ind": {
+          "relpath": "genomics/uganda_canephora/Coffea_canephora.ind",
+          "url": "https://zenodo.org/api/records/5924003/files/Coffea_canephora.ind/content"
+        },
+        "pos": {
+          "relpath": "genomics/uganda_canephora/Coffea_canephora.pos",
+          "url": "https://zenodo.org/api/records/5924003/files/Coffea_canephora.pos/content"
+        },
+        "readme": {
+          "relpath": "genomics/uganda_canephora/README",
+          "url": "https://zenodo.org/api/records/5924003/files/README/content"
+        }
+      }
+    },
+    "coffea_arabica_ethiopia": {
+      "species": "Coffea arabica",
+      "common_name": "Arabica coffee",
+      "region": "Southwestern Ethiopia (Gera and Gomma districts)",
+      "canonical_doi": "10.5061/dryad.70rxwdc0n",
+      "microclimate_doi": "10.5061/dryad.zgmsbcck2",
+      "paper_doi": "10.1111/mec.16458",
+      "license": "CC0-1.0",
+      "mirror_note": "Official Dryad archive mirrors on Zenodo records 6464122 and 10436869",
+      "files": {
+        "raf": {
+          "relpath": "genomics/ethiopia_arabica/RAF_Fst_0.03.txt",
+          "url": "https://zenodo.org/api/records/6464122/files/RAF_Fst_0.03.txt/content"
+        },
+        "env": {
+          "relpath": "genomics/ethiopia_arabica/Env_var.txt",
+          "url": "https://zenodo.org/api/records/6464122/files/Env_var.txt/content"
+        },
+        "readme_gen": {
+          "relpath": "genomics/ethiopia_arabica/README.txt",
+          "url": "https://zenodo.org/api/records/6464122/files/README.txt/content"
+        },
+        "in_situ_climate": {
+          "relpath": "genomics/ethiopia_arabica/Coffee_leaf_rust_hyperparasite_climate_data.csv",
+          "url": "https://zenodo.org/api/records/10436869/files/Coffee_leaf_rust_hyperparasite_climate_data.csv/content"
+        },
+        "readme_clim": {
+          "relpath": "genomics/ethiopia_arabica/README_climate.md",
+          "url": "https://zenodo.org/api/records/10436869/files/README.md/content"
+        }
+      }
+    },
+    "theobroma_cacao_costa_rica": {
+      "species": "Theobroma cacao",
+      "common_name": "Cacao",
+      "region": "Costa Rica (farmer-maintained agroforestry landscapes)",
+      "canonical_url": "https://github.com/Specht-Lab/Costa_Rican_Cacao_Mol_Ecol",
+      "paper_doi": "10.1111/mec.70506",
+      "license": "Public GitHub archive (Herrighty et al., 2026)",
+      "files": {
+        "genotypes": {
+          "relpath": "genomics/costa_rica_cacao/datasetB_CR_only_genotypes.txt",
+          "url": "https://raw.githubusercontent.com/Specht-Lab/Costa_Rican_Cacao_Mol_Ecol/main/Analysis7_AMOVA/datasetB_CR_only_genotypes.txt"
+        },
+        "metadata": {
+          "relpath": "genomics/costa_rica_cacao/PCA_metadata.xlsx",
+          "url": "https://raw.githubusercontent.com/Specht-Lab/Costa_Rican_Cacao_Mol_Ecol/main/Analysis4_PCA/PCA_metadata.xlsx"
+        },
+        "latlong": {
+          "relpath": "genomics/costa_rica_cacao/CRlatlong.txt",
+          "url": "https://raw.githubusercontent.com/Specht-Lab/Costa_Rican_Cacao_Mol_Ecol/main/Analysis6_IBD/CRlatlong.txt"
+        }
+      }
+    }
+  },
+  "microclimate_sources": {
+    "niether_2018_bolivia_cacao": {
+      "title": "Microclimate in cocoa production systems Data",
+      "canonical_doi": "10.5281/zenodo.1185579",
+      "paper_doi": "10.1007/s13595-018-0723-9",
+      "license": "CC-BY-4.0",
+      "relpath": "microclimate/niether_2018_cocoa_microclimate.zip",
+      "url": "https://zenodo.org/api/records/1185579/files/Microclimate%20in%20cocoa%20production%20systems%20Data.zip/content"
+    },
+    "defrenne_2019_global_canopy": {
+      "title": "Global buffering of temperatures under forest canopies: Data and Code",
+      "canonical_doi": "10.6084/m9.figshare.7604849.v4",
+      "paper_doi": "10.1038/s41559-019-0842-1",
+      "license": "CC-BY-4.0",
+      "relpath": "microclimate/defrenne_2019_Data.csv",
+      "url": "https://ndownloader.figshare.com/files/14118641",
+      "verified_md5": "f8284f5b2ba84f8868d49c4bf1c20bda"
+    }
+  }
+}

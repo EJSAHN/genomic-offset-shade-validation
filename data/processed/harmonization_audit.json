@@ -1,0 +1,353 @@
+{
+  "protocol_version": "1.0",
+  "seed": 20261213,
+  "microclimate_calibration": {
+    "niether_2018": {
+      "sensor_height_m": 1.0,
+      "gauge_height_m": 1.0,
+      "n_hourly_slots": 289872,
+      "n_valid_T": 137064,
+      "n_valid_RH": 134289,
+      "n_valid_T_and_RH": 134289,
+      "n_duplicated_plot_hour_excess": 54,
+      "n_date_year_mismatch_rows": 25920,
+      "n_date_year_mismatch_valid_T": 16560,
+      "seq_hour_mismatches": {
+        "year": 0,
+        "month": 18,
+        "day": 0,
+        "time": 36
+      },
+      "n_daily_plot_records": 12078,
+      "n_daily_valid_plot_records": 5731,
+      "af_2013_all_days": 570,
+      "af_2013_all_dtmax": -1.5511184210526316,
+      "af_2013_24h_days": 562,
+      "af_2013_24h_dtmax": -1.5583081258007119,
+      "af_2014_all_days": 1466,
+      "af_2014_all_dtmax": -0.41141484774897674,
+      "n_2014_unique24h_af_days": 1449,
+      "n_2014_unique24h_bar_days": 652,
+      "af_2013_2014_24h_days": 2011,
+      "af_2013_2014_24h_dtmax": -0.7282123322890767,
+      "n_throughfall_records": 1728,
+      "n_throughfall_contrasted": 1404,
+      "n_throughfall_dry_contrasted": 1164,
+      "n_throughfall_wet_contrasted": 240,
+      "n_throughfall_total_plot_gauges": 148,
+      "n_throughfall_contrasted_blocks": 3,
+      "n_throughfall_contrasted_plots": 15,
+      "n_throughfall_contrasted_plot_gauges": 120,
+      "tf_mono_pct": 93.0375433266901,
+      "tf_af_pct": 70.68433133729002,
+      "tf_safs_pct": 77.26167557952265,
+      "tf_rel_loss_all_record_mean": 0.20491233094301436,
+      "tf_rel_loss_dry_record_mean": 0.2086793065159185,
+      "tf_rel_loss_wet_record_mean": 0.18691459889227863,
+      "tf_rel_loss_all_mm_weighted": 0.1871891491178062,
+      "tf_rel_loss_dry_mm_weighted": 0.1870421908372713,
+      "closure_1_3m_mono": 0.5355679430990989,
+      "closure_1_3m_af_safs_mean": 0.8298753501510595,
+      "closure_1_3m_gap": 0.29430740705196057,
+      "closure_1_3m_gap_mm": 0.30207953514137653,
+      "closure_1_3m_gap_dry": 0.2905270431722662,
+      "closure_1_3m_gap_dry_mm": 0.29965521595636857,
+      "gamma_ann_closure_rec": 0.5071436113567943,
+      "gamma_dry_closure_rec": 0.5156353173382912,
+      "gamma_ann_closure_mm": 0.46839560604262265,
+      "gamma_dry_closure_mm": 0.46896678620552784,
+      "af_2014_24h_dtmax": -0.40625661389463985,
+      "bar_2014_24h_dtmax": -3.6016336911042948,
+      "tseas_rel_slope_2seas": -0.1125465355707378,
+      "tseas_rel_slope_2014_monthly": -0.04582200137894935
+    },
+    "ethiopia_microclimate": {
+      "n_matched": 58,
+      "n_complete_12": 42,
+      "canopy_column_pearson_r": 0.5448758793736203,
+      "canopy_column_mean_abs_gap_pp": 11.902579638793105,
+      "slopes": {
+        "Tmax_dry": {
+          "n_all": 58,
+          "n_complete": 42,
+          "slope_elev": -4.543209864604962,
+          "se_elev": 1.6484326903778554,
+          "p_elev": 0.007919744925610607,
+          "r2_elev": 0.6180260503004987,
+          "slope_elev_dist": -2.8672626772267,
+          "se_elev_dist": 1.7713523850060875,
+          "p_elev_dist": 0.11134159629511722,
+          "r2_elev_dist": 0.6488209291470135,
+          "slope_42_elev_dist": -4.88665880236247,
+          "p_42_elev_dist": 0.007324814050637824,
+          "slope_envcover_elev": -2.8307698137247637
+        },
+        "Tmin_dry": {
+          "n_all": 58,
+          "n_complete": 42,
+          "slope_elev": -1.048198270075732,
+          "se_elev": 1.3520324766601626,
+          "p_elev": 0.4414972973614577,
+          "r2_elev": 0.16999084187046543,
+          "slope_elev_dist": 1.9435600777632283,
+          "se_elev_dist": 1.1912533832270185,
+          "p_elev_dist": 0.10859860729245542,
+          "r2_elev_dist": 0.48696816487534833,
+          "slope_42_elev_dist": 2.156777784778731,
+          "p_42_elev_dist": 0.05230744325778887,
+          "slope_envcover_elev": -0.013435795343462774
+        },
+        "VPD_dry": {
+          "n_all": 58,
+          "n_complete": 42,
+          "slope_elev": -0.2909620241667451,
+          "se_elev": 0.12200372661967337,
+          "p_elev": 0.020559676549076932,
+          "r2_elev": 0.423813191398396,
+          "slope_elev_dist": -0.050356797054920084,
+          "se_elev_dist": 0.11412207866682299,
+          "p_elev_dist": 0.6607910725394197,
+          "r2_elev_dist": 0.598594009542404,
+          "slope_42_elev_dist": -0.10264748486296588,
+          "p_42_elev_dist": 0.42121687036841404,
+          "slope_envcover_elev": -0.062058904906068975
+        },
+        "Tmax_wet": {
+          "n_all": 58,
+          "n_complete": 42,
+          "slope_elev": -4.902757324142596,
+          "se_elev": 1.4115242184296228,
+          "p_elev": 0.0010092574992185764,
+          "r2_elev": 0.7351758535908889,
+          "slope_elev_dist": -4.7761270567517276,
+          "se_elev_dist": 1.5813874640973455,
+          "p_elev_dist": 0.0038533129349695586,
+          "r2_elev_dist": 0.7353420886011047,
+          "slope_42_elev_dist": -4.840921540187106,
+          "p_42_elev_dist": 0.006335451424824349,
+          "slope_envcover_elev": -3.302715041301135
+        },
+        "Tmin_wet": {
+          "n_all": 58,
+          "n_complete": 42,
+          "slope_elev": -0.4531808848083906,
+          "se_elev": 0.4149333454843267,
+          "p_elev": 0.27951620690757084,
+          "r2_elev": 0.8535172069262269,
+          "slope_elev_dist": 0.40577287316415495,
+          "se_elev_dist": 0.37942483414349265,
+          "p_elev_dist": 0.28962775322847845,
+          "r2_elev_dist": 0.9024766014965866,
+          "slope_42_elev_dist": 0.703212311412507,
+          "p_42_elev_dist": 0.06829135821553278,
+          "slope_envcover_elev": 0.12186511338835378
+        },
+        "VPD_wet": {
+          "n_all": 58,
+          "n_complete": 42,
+          "slope_elev": -0.0945518320252891,
+          "se_elev": 0.07622741108126484,
+          "p_elev": 0.22009615764078108,
+          "r2_elev": 0.5664926872739906,
+          "slope_elev_dist": -0.03150168141700873,
+          "se_elev_dist": 0.08311700505151358,
+          "p_elev_dist": 0.7061710593093604,
+          "r2_elev_dist": 0.5896246709908928,
+          "slope_42_elev_dist": -0.06860933838778481,
+          "p_42_elev_dist": 0.455404474089556,
+          "slope_envcover_elev": -0.05149006298239977
+        }
+      }
+    },
+    "defrenne_2019": {
+      "Tropical_Tmax_All55": {
+        "n": 55,
+        "n_studies": 19,
+        "n_cover_nonmissing": 9,
+        "mean_buffering": -7.011423555854546,
+        "mean_open": 33.85186341745455,
+        "slope_vs_open": -0.6890848593244764,
+        "p_ols_row": 2.5286542413491644e-11,
+        "r2": 0.5714013229813394,
+        "slope_cluster_ci_lo": -0.9700673835502098,
+        "slope_cluster_ci_hi": -0.2683307422937749,
+        "alpha_amp": 0.0982803069640672,
+        "alpha_cluster_ci_lo": 0.04977225115614556,
+        "alpha_cluster_ci_hi": 0.12833461661260862
+      },
+      "Tropical_Tmax_gt0m": {
+        "n": 35,
+        "n_studies": 15,
+        "n_cover_nonmissing": 5,
+        "mean_buffering": -5.599951302057143,
+        "mean_open": 32.853499656000004,
+        "slope_vs_open": -0.3337526609000375,
+        "p_ols_row": 0.06398636285374493,
+        "r2": 0.10016159573158234,
+        "slope_cluster_ci_lo": -0.7397447660046579,
+        "slope_cluster_ci_hi": 0.06707854943862544,
+        "alpha_amp": 0.05959920772479458,
+        "alpha_cluster_ci_lo": -0.015992911957750704,
+        "alpha_cluster_ci_hi": 0.12311402402172783
+      },
+      "Tropical_Tmax_ge0.5m": {
+        "n": 28,
+        "n_studies": 13,
+        "n_cover_nonmissing": 5,
+        "mean_buffering": -5.078880229285714,
+        "mean_open": 31.91739687392857,
+        "slope_vs_open": -0.1811527449877194,
+        "p_ols_row": 0.35703687540407136,
+        "r2": 0.03271106621330866,
+        "slope_cluster_ci_lo": -0.6009616524010324,
+        "slope_cluster_ci_hi": 0.1217770249745522,
+        "alpha_amp": 0.03566785133919105,
+        "alpha_cluster_ci_lo": -0.025129943650592117,
+        "alpha_cluster_ci_hi": 0.11476431010363194
+      },
+      "Tropical_Tmax_ge1m": {
+        "n": 22,
+        "n_studies": 11,
+        "n_cover_nonmissing": 5,
+        "mean_buffering": -4.616421729,
+        "mean_open": 31.522889810454547,
+        "slope_vs_open": -0.084345545007333,
+        "p_ols_row": 0.6692355400278989,
+        "r2": 0.00931196795149647,
+        "slope_cluster_ci_lo": -0.5080645483675202,
+        "slope_cluster_ci_hi": 0.2278764964362673,
+        "alpha_amp": 0.01827076249933599,
+        "alpha_cluster_ci_lo": -0.053257641799637004,
+        "alpha_cluster_ci_hi": 0.11619521542642522
+      },
+      "Tropical_Tmax_OmitZhu": {
+        "n": 47,
+        "n_studies": 18,
+        "n_cover_nonmissing": 1,
+        "mean_buffering": -5.8431552249361705,
+        "mean_open": 32.79898910553191,
+        "slope_vs_open": -0.3796446124202292,
+        "p_ols_row": 0.0001088339267620454,
+        "r2": 0.2856863051976216,
+        "slope_cluster_ci_lo": -0.5607718433448048,
+        "slope_cluster_ci_hi": -0.14440738505801812,
+        "alpha_amp": 0.06497253586556505,
+        "alpha_cluster_ci_lo": 0.029210897261330436,
+        "alpha_cluster_ci_hi": 0.09722578084687951
+      },
+      "Tropical_Tmin": {
+        "n": 42,
+        "n_studies": 15,
+        "mean_buffering": 0.22556447516666664
+      },
+      "Tropical_Tmean": {
+        "n": 46,
+        "n_studies": 16,
+        "mean_buffering": -3.2692684687391305
+      },
+      "shared_reference_cover": {
+        "n_rows": 11,
+        "mean_cover_frac": 0.9263636363636364
+      }
+    }
+  },
+  "genomic_panels": {
+    "coffea_canephora_uganda": {
+      "panel": "coffea_canephora_uganda",
+      "species": "Coffea canephora",
+      "assay_type": "323-candidate-gene capture panel (LD-pruned at r2>0.5 in source archive; 4,753 in-target + 1,107 off-target raw SNPs)",
+      "n_raw_samples": 207,
+      "n_qc_samples": 204,
+      "n_raw_snps": 5860,
+      "n_qc_snps": 5828,
+      "n_unplaced_chrUn_snps": 788,
+      "qc_missing_rate": 0.01185705922725988,
+      "unique_gps_exact": 203,
+      "unique_gps_round4": 201,
+      "duplicate_coord_sample_ids": [
+        "IT32",
+        "KB31"
+      ],
+      "unique_5m_cells_true": 21,
+      "unique_30s_profiles": 47,
+      "n_source_forests": 7,
+      "forest_counts": {
+        "Budongo": 62,
+        "Itwara": 23,
+        "Kalangala": 10,
+        "Kibale": 19,
+        "Mabira": 25,
+        "Malabigambo": 16,
+        "Zoka": 49
+      },
+      "spatial_block_tree_counts": {
+        "1": 26,
+        "2": 25,
+        "3": 42,
+        "4": 62,
+        "5": 49
+      },
+      "spatial_block_cell_counts": {
+        "1": 6,
+        "2": 4,
+        "3": 4,
+        "4": 6,
+        "5": 1
+      },
+      "worldclim_vs_paper_r": {
+        "BIO1": 0.995394614010884,
+        "BIO5": 0.9892113752579791,
+        "BIO12": 0.9880044016262033
+      }
+    },
+    "theobroma_cacao_costa_rica": {
+      "panel": "theobroma_cacao_costa_rica",
+      "species": "Theobroma cacao",
+      "n_sampled_source_study": 94,
+      "n_datasetB_samples": 93,
+      "n_qc_samples": 93,
+      "n_raw_snps": 3540,
+      "n_qc_snps": 3100,
+      "qc_missing_rate": 0.02625043357613597,
+      "n_farms": 17,
+      "n_regions": 4,
+      "unique_5m_cells_true": 15,
+      "spatial_block_tree_counts": {
+        "1": 2,
+        "2": 33,
+        "3": 21,
+        "4": 37
+      },
+      "notes": "94 trees sampled in Herrighty et al. (2026), 93 in Dataset B; typo VA7L_6 reconciled to VAL7_6; block 1 has 2 trees at identical coordinates; 15 true 5-arc-min cells."
+    },
+    "coffea_arabica_ethiopia": {
+      "panel": "coffea_arabica_ethiopia",
+      "species": "Coffea arabica",
+      "source_marker_note": "487 released pool-GBS SNPs pre-filtered in Zewdie et al. (2023) at FST >= 0.03 across 60 16-shrub pools.",
+      "n_raw_genomic_sites": 60,
+      "n_raw_microclimate_sites": 58,
+      "n_matched_sites": 58,
+      "n_complete_12_field_sites": 42,
+      "n_released_snps": 487,
+      "n_qc_snps": 355,
+      "qc_missing_rate": 0.006265177270519669,
+      "elevation_range_m": [
+        1506.0,
+        2159.0
+      ],
+      "canopy_cover_range_pct": [
+        31.92833333,
+        80.26333333
+      ],
+      "spatial_block_counts": {
+        "1": 10,
+        "2": 10,
+        "3": 10,
+        "4": 10,
+        "5": 9,
+        "6": 9
+      },
+      "district_future_note": "Only 2 district centroids (Gera, Gomma) supply CMIP6 warming deltas, not 58 independent future climates."
+    }
+  }
+}

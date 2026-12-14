@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "title": "When independent locus splits favor the wrong decision: genomic offset shade optimization in robusta coffee",
+  "primary_question": "How accurately do held-out locus splits evaluate genomic offset shade decisions relative to genotype-free climate-and-coordinate controls (M0) and isotropic structure controls (M_iso) in wild Ugandan Coffea canephora, and how do regularization, structure covariates, spatial transferability, and microclimate assumptions shape those rankings?",
+  "seed": 20261213,
+  "focal_panel": {
+    "species": "Coffea canephora",
+    "region": "Uganda (seven forests, five contiguous spatial blocks)",
+    "n_qc_trees": 204,
+    "n_qc_snps": 5828,
+    "n_placed_snps": 5040,
+    "assay": "323-gene targeted capture",
+    "unique_5m_cells": 21
+  },
+  "auxiliary_panels": [
+    {
+      "species": "Theobroma cacao",
+      "region": "Costa Rica",
+      "n_qc_trees": 93,
+      "n_qc_snps": 3100,
+      "unique_5m_cells": 15,
+      "blocks": 4
+    },
+    {
+      "species": "Coffea arabica",
+      "region": "Southwestern Ethiopia",
+      "n_matched_sites": 58,
+      "n_complete_sites": 42,
+      "n_qc_snps": 355,
+      "blocks": 6
+    }
+  ],
+  "climate_design": {
+    "baseline": "WorldClim version 2.1 five-arc-minute (1970-2000)",
+    "gcms": [
+      "ACCESS-CM2",
+      "MIROC6",
+      "MPI-ESM1-2-HR"
+    ],
+    "ssps": [
+      "ssp245",
+      "ssp585"
+    ],
+    "horizons": [
+      "2041-2060",
+      "2061-2080"
+    ],
+    "variables_9": [
+      "BIO1",
+      "BIO2",
+      "BIO4",
+      "BIO5",
+      "BIO6",
+      "BIO12",
+      "BIO14",
+      "BIO15",
+      "BIO17"
+    ],
+    "variables_4": [
+      "BIO5",
+      "BIO6",
+      "BIO12",
+      "BIO14"
+    ]
+  },
+  "analysis_modules": [
+    "Empirical microclimate sensor calibration across Bolivian cacao (1.0 m loggers and gauges), Ethiopian arabica canopy gradients, and tropical forest temperature-buffering pairs.",
+    "Unconditional out-of-region allele-frequency cross-validation (five-block, cell-disjoint seven-forest, leave-one-cell-out, within-fold SNP filtering, and extended penalty grids up to 100,000) paired with matched cell-exchange nulls.",
+    "Decoupled selection-versus-scoring cross-evaluation (lambda_sel x lambda_eval in {0.0001, 0.05, 1.0}) across 11-chromosome x 3-GCM holdouts comparing genomic pRDA, genotype-free M0, isotropic M_iso, standardized Euclidean climate, fixed shade levels, and hindsight oracle.",
+    "Known-target continuous-trait simulations (20-replicate SNR scan and 200-replicate paired independent-seed boundary map at SNR = 2, lambda = 0.05) plus post hoc no-PC 72-direction screen, 200-draw BIO1+BIO2 validation, and conditional infinite-locus limit M_inf = M0 + 4 u u^T.",
+    "Standing canopy baseline denominators (c0 in {0, 15, 30, 50, 70%}), hydrological sensitivity (H0-H2), common-grid pRDA versus PC-RF extrapolation, piecewise break-even classification across seven penalties, 21-cell priority stability, and leave-one-GCM-out climate-analogue regret."
+  ],
+  "scope_restraints": [
+    "No operational shade recommendation without independent common-garden survival, growth, or yield trials.",
+    "No general bound on genomic decision value from a single fitted scoring penalty.",
+    "Diagnostic shuffle and cell-exchange exceedance counts are reported as empirical references rather than formal P-values.",
+    "The no-PC BIO1+BIO2 counterexample demonstrates an analytical mechanism under a fixed design rather than natural reversal frequency."
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "figure": "Fig1_spatial_replication_and_microclimate.pdf",
+    "width_in": 5.46,
+    "height_in": 5.05,
+    "type3_fonts": 0,
+    "panel_14pt_count": 4,
+    "expected_panels": 4,
+    "min_base_pt": 6.0,
+    "status": "PASS"
+  },
+  {
+    "figure": "Fig2_spatial_transferability_and_nulls.pdf",
+    "width_in": 5.51,
+    "height_in": 5.03,
+    "type3_fonts": 0,
+    "panel_14pt_count": 4,
+    "expected_panels": 4,
+    "min_base_pt": 6.0,
+    "status": "PASS"
+  },
+  {
+    "figure": "Fig3_genomic_incremental_value.pdf",
+    "width_in": 5.75,
+    "height_in": 5.08,
+    "type3_fonts": 0,
+    "panel_14pt_count": 4,
+    "expected_panels": 4,
+    "min_base_pt": 6.0,
+    "status": "PASS"
+  },
+  {
+    "figure": "Fig4_baselines_hydrology_and_pcrf.pdf",
+    "width_in": 5.5,
+    "height_in": 5.0,
+    "type3_fonts": 0,
+    "panel_14pt_count": 4,
+    "expected_panels": 4,
+    "min_base_pt": 6.0,
+    "status": "PASS"
+  },
+  {
+    "figure": "Fig5_breakeven_priority_and_analogue.pdf",
+    "width_in": 5.48,
+    "height_in": 5.17,
+    "type3_fonts": 0,
+    "panel_14pt_count": 4,
+    "expected_panels": 4,
+    "min_base_pt": 6.0,
+    "status": "PASS"
+  },
+  {
+    "figure": "FigS1_known_target_200rep_boundary.pdf",
+    "width_in": 6.43,
+    "height_in": 3.21,
+    "type3_fonts": 0,
+    "panel_14pt_count": 2,
+    "expected_panels": 2,
+    "min_base_pt": 6.2,
+    "status": "PASS"
+  },
+  {
+    "figure": "FigS2_ridge_rotation_limit.pdf",
+    "width_in": 6.21,
+    "height_in": 2.63,
+    "type3_fonts": 0,
+    "panel_14pt_count": 2,
+    "expected_panels": 2,
+    "min_base_pt": 6.6,
+    "status": "PASS"
+  }
+]

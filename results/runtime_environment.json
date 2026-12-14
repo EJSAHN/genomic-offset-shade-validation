@@ -1,0 +1,16 @@
+{
+  "python": "3.10.19 | packaged by conda-forge | (main, Jan 26 2026, 23:39:36) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.2.6",
+  "scipy": "1.15.2",
+  "pandas": "2.3.3",
+  "sklearn": "1.7.2",
+  "statsmodels": "0.14.6",
+  "seed": 20261213,
+  "thread_env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "numpy_blas_config": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: <ENV_PREFIX>/Library/include\n    lib directory: <ENV_PREFIX>/Library/lib\n    name: blas\n    openblas configuration: unknown\n    pc file directory: <BUILD_PREFIX>\n    version: 3.9.0\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: <ENV_PREFIX>/Library/include\n    lib directory: <ENV_PREFIX>/Library/lib\n    name: lapack\n    openblas configuration: unknown\n    pc file directory: <BUILD_PREFIX>\n    version: 3.9.0\nCompilers:\n  c:\n    commands: cl.exe\n    linker: link\n    name: msvc\n    version: 19.29.30158\n  c++:\n    commands: cl.exe\n    linker: link\n    name: msvc\n    version: 19.29.30158\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.1.0\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\nPython Information:\n  path: <BUILD_PREFIX>\n  version: '3.10'\nSIMD Extensions:\n  baseline:\n  - SSE\n  - SSE2\n  - SSE3\n  found:\n  - SSSE3\n  - SSE41\n  - POPCNT\n  - SSE42\n  - AVX\n  - F16C\n  - FMA3\n  - AVX2\n  - AVX512F\n  - AVX512CD\n  - AVX512_SKX\n  - AVX512_CLX\n  - AVX512_CNL\n  - AVX512_ICL\n\n"
+}

@@ -1,0 +1,246 @@
+{
+  "description": "Static read-only SHA-256 lock of all 60 verified public raw inputs (never overwritten by analysis scripts).",
+  "n_files": 60,
+  "files": {
+    "climate/cmip6_5m/wc2.1_5m_bioc_ACCESS-CM2_ssp245_2041-2060.tif": {
+      "bytes": 131649831,
+      "sha256": "6206f8ab937f9ae46ed4110d97f64bbf3023c73591bdc3b84903af1354fd5df7"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_ACCESS-CM2_ssp245_2061-2080.tif": {
+      "bytes": 131765015,
+      "sha256": "25564578be6ca4b173bf8cc4baa36070ce79a7d1ac88eb1465e5ab8a364ab996"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_ACCESS-CM2_ssp585_2041-2060.tif": {
+      "bytes": 131741871,
+      "sha256": "348f2b2d818b64034871ca364f2a72a3011401db87a876ff6b805b036d5c7b57"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_ACCESS-CM2_ssp585_2061-2080.tif": {
+      "bytes": 132010856,
+      "sha256": "76ddadc6a738cfaa998cc401e308f21da857f26d9155e37bc632497060770076"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MIROC6_ssp245_2041-2060.tif": {
+      "bytes": 130804176,
+      "sha256": "24074a6a0ee43121b16e8433f69e07aaf7b3ed5c2e674cff9bd7b934f456e3ec"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MIROC6_ssp245_2061-2080.tif": {
+      "bytes": 130855249,
+      "sha256": "9b35dc8e5cbb723917e428bd457893324046b2596785b9136c61296b96da0b82"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MIROC6_ssp585_2041-2060.tif": {
+      "bytes": 130877289,
+      "sha256": "2834f204392fe80ccba80477a7783c53d88e9c79b2ae61d518535425366817e7"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MIROC6_ssp585_2061-2080.tif": {
+      "bytes": 131031455,
+      "sha256": "46499ec7fea879634ba9d3a081b23b7010b2dcf2873eb143d227083b35f084a7"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MPI-ESM1-2-HR_ssp245_2041-2060.tif": {
+      "bytes": 131060930,
+      "sha256": "f70e4d059539580882e5346abdbcad2d082ec57acd306d3ab7460636e6ccd90c"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MPI-ESM1-2-HR_ssp245_2061-2080.tif": {
+      "bytes": 131071995,
+      "sha256": "0847332c916d6ec20a12a644a92293296154d2ee6b48689d633f50f80e5f1050"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MPI-ESM1-2-HR_ssp585_2041-2060.tif": {
+      "bytes": 131117512,
+      "sha256": "0cb8e7aa7f9d6703adc0cd29c2f447ef0f77d029f5e5ede7dd63dfa7cade0067"
+    },
+    "climate/cmip6_5m/wc2.1_5m_bioc_MPI-ESM1-2-HR_ssp585_2061-2080.tif": {
+      "bytes": 131347725,
+      "sha256": "05f245417ac29898f3d70d3b7798b2e7d83319819993cfd23f28d3b6ca3b6a19"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_1.tif": {
+      "bytes": 14110480,
+      "sha256": "9acbcb4217768edda6d41b2721705f25a1dcb9771b0b639136af0d0b710a5b47"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_10.tif": {
+      "bytes": 12899517,
+      "sha256": "de57070a59894e88ee1c3218e67837aed50faa30bf3e5a2050b8749c0afa15ff"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_11.tif": {
+      "bytes": 13230043,
+      "sha256": "c1ad47bccea46cd2ea8ed3d7dcb0f6a40707ab5607db46898711fce1144975f8"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_12.tif": {
+      "bytes": 6998738,
+      "sha256": "6e4176a82e517b33da03f4936ba4654333a15510aceeecfdd8e059866ed0a90a"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_13.tif": {
+      "bytes": 5080855,
+      "sha256": "73fcc1ba7aef7134b523f300d869ca35ef792d280e9b0cc0557edd61ef8ac439"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_14.tif": {
+      "bytes": 3211489,
+      "sha256": "ad1809fa8a6fcb7d33572ee7183d7e4dba07dd867f266e7a3ced33ff348a9c31"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_15.tif": {
+      "bytes": 12987711,
+      "sha256": "5f83f8f35288caef1cf6001d99fcfa23f4a0a0d65b517e038c79aa8f0a4b33d7"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_16.tif": {
+      "bytes": 6042145,
+      "sha256": "77d2dec7366912b79a3c296ce5f9798c52fac7b8b0d7a47c34fd6d162321645b"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_17.tif": {
+      "bytes": 4463837,
+      "sha256": "ef08e50dbcc2d0fbd58b429aa08bb133f1f499bc30fa5135edfff2ac97f56148"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_18.tif": {
+      "bytes": 5313371,
+      "sha256": "a6d30b0131295619f40bb16936d15f70f430c8f240e03952849cd59b78ec9587"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_19.tif": {
+      "bytes": 5376012,
+      "sha256": "fb5a38dcf6b8a551b3b4a55adddf03dc5eb0eed120ddb43c102f8bd25d4645dc"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_2.tif": {
+      "bytes": 13146937,
+      "sha256": "753172c8ab5b8960121544a6ecff7f7ff61a54f34e95bce3880220d7a5ae8347"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_3.tif": {
+      "bytes": 14239028,
+      "sha256": "d00f1374bcc42df60c87a92d1e731d9793df54c95326a04179b71de84b17a21b"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_4.tif": {
+      "bytes": 14471227,
+      "sha256": "3fec9a62840d964d3eb023f268ee5ea551ab806e39a42c1af7a715ead0eb34d2"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_5.tif": {
+      "bytes": 10861141,
+      "sha256": "d1fc6aa35c4e66fe83b996f545f79d3fd8e0fa4ef7c91a99db67d1416fdaf905"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_6.tif": {
+      "bytes": 11357239,
+      "sha256": "76b24b60b5fbc32f3d8c9ec5e5134d45508eeaee046101c1a091ed818a5291e6"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_7.tif": {
+      "bytes": 11673100,
+      "sha256": "87fcaecf611176ba955751d8c7e47c6e71a242d28beeb80b00d433aa7d218cb7"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_8.tif": {
+      "bytes": 13174146,
+      "sha256": "d00273edda50268184fb340c2822efae020b5b05b827bf2b8eca1a8a1d96f02c"
+    },
+    "climate/historical_5m/wc2.1_5m_bio_9.tif": {
+      "bytes": 13322483,
+      "sha256": "15b95cf214c41c042fc99b8381bdf9c62914b94a492678073cf9e75125e9dec3"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_01.tif": {
+      "bytes": 7682288,
+      "sha256": "a04c114e28a71fd0fc01610c97c73c0a2d558a4dae72cdec341a1408561ed4e0"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_02.tif": {
+      "bytes": 7296872,
+      "sha256": "136718c0d6803874c900792fcf797286539dbef52420d6343a35ef0fa5172105"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_03.tif": {
+      "bytes": 6877244,
+      "sha256": "cec6170fcaea350ddb6330320965c40eb5df1ba1df67b57500363ae37176c3cc"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_04.tif": {
+      "bytes": 7303959,
+      "sha256": "faa65994e0ab062ecaaa7b0276438308503a99dce8df1596796fc5ca0f85387b"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_05.tif": {
+      "bytes": 7479684,
+      "sha256": "411c66933bce071edf6b96f4eac3a6f8bab516c91e2b394cc7358921927416ac"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_06.tif": {
+      "bytes": 7545638,
+      "sha256": "e694ff38327b47828e5eced32c3303ba7ba1d1584c972cec1b38b7e1ca3e94f3"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_07.tif": {
+      "bytes": 7655071,
+      "sha256": "2d3d5a60cafda4b7f7127e9f30764d6c3350a5567077975773cd2093bf208562"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_08.tif": {
+      "bytes": 7937523,
+      "sha256": "560c4b9560e0736ce9187562dad5e2bd0cb25853bfb3bfa49e971df2787ee457"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_09.tif": {
+      "bytes": 7697775,
+      "sha256": "088970f5eaa26aca0c374bd2869b9bf7964872ba921948cb94f36e998b40f689"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_10.tif": {
+      "bytes": 7476660,
+      "sha256": "2e67b3bcc9a4f922a0a7d1638afdec0ae36e72d373b35651cfd6bc42ade66679"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_11.tif": {
+      "bytes": 7637038,
+      "sha256": "b0790bdc0ef66c65086c58debd1414caba8c0746bf3e0d0e7ab13edaa35f5707"
+    },
+    "climate/historical_5m/wc2.1_5m_vapr_12.tif": {
+      "bytes": 7979236,
+      "sha256": "b46bea986032c914a90b3f392f24c0afc27cb2203e939ce010660aa48387b2f5"
+    },
+    "climate/wc2.1_5m_bio.zip": {
+      "bytes": 179563774,
+      "sha256": "8099ed250162d4698b7dcbb1b85dd0c2a83e5db555ac76f626940cd4db2c2268"
+    },
+    "climate/wc2.1_5m_vapr.zip": {
+      "bytes": 90022021,
+      "sha256": "3e9c1a369057bcebb9b015e7411e0ba1205db15650adc932096de3c3facef5d8"
+    },
+    "genomics/costa_rica_cacao/CRlatlong.txt": {
+      "bytes": 2006,
+      "sha256": "bc80c5a92c12075e7d67cf2a7dc4791bfe92df2cd47079c422f3278c45b2f927"
+    },
+    "genomics/costa_rica_cacao/datasetB_CR_only_genotypes.txt": {
+      "bytes": 1018692,
+      "sha256": "a390f38a171c6758b61a11b33d930d9f5aacaaef58ef7b3be5e7424df44e6bf9"
+    },
+    "genomics/costa_rica_cacao/PCA_metadata.xlsx": {
+      "bytes": 13598,
+      "sha256": "c03008beaa3e07dda2e3bb66c3f30ce5bf0f1460b4ac3b15a6558c2f122ba657"
+    },
+    "genomics/ethiopia_arabica/Coffee_leaf_rust_hyperparasite_climate_data.csv": {
+      "bytes": 15884,
+      "sha256": "87b80860b3e5b829413a386b45cd324863d8b5eb57031703585d84bd30de1c31"
+    },
+    "genomics/ethiopia_arabica/Env_var.txt": {
+      "bytes": 2817,
+      "sha256": "33ab3fbf0240e98857edcc4517f07160bbf4a1a9da69445b700e4e858522c480"
+    },
+    "genomics/ethiopia_arabica/RAF_Fst_0.03.txt": {
+      "bytes": 266381,
+      "sha256": "f0d01342ed82e1bba94d9f52721d33f254ac8302c01799e711fc521d8f8f92df"
+    },
+    "genomics/ethiopia_arabica/README.txt": {
+      "bytes": 3023,
+      "sha256": "9bea6e8399b72a309b2ceea2dd7f025d18f7a6904c8ed1832846d5c006ec7199"
+    },
+    "genomics/ethiopia_arabica/README_climate.md": {
+      "bytes": 3891,
+      "sha256": "0b2dc5302673ea78cd549085f22d5b875752c25213bbb8a82df15feaf8644698"
+    },
+    "genomics/uganda_canephora/Coffea_canephora.env": {
+      "bytes": 39439,
+      "sha256": "c5ac9bc05a5b774b9c9a0b66cf412326054d7b157911c12467f6f946eab6b058"
+    },
+    "genomics/uganda_canephora/Coffea_canephora.ind": {
+      "bytes": 1238,
+      "sha256": "9e97e7ac0db9d92eb49febd1081320f8ef5db1fdf4e0678c79977631c9f36782"
+    },
+    "genomics/uganda_canephora/Coffea_canephora.lfmm": {
+      "bytes": 2426758,
+      "sha256": "2d5ca9e44523d7e4359caa78e96d9b4420d01874eca6c427e1d8facf6a2e1d5d"
+    },
+    "genomics/uganda_canephora/Coffea_canephora.pos": {
+      "bytes": 86542,
+      "sha256": "2e73cbf0ea7877431fd04063c6243646762205591902b3dd01e876de0c5e8882"
+    },
+    "genomics/uganda_canephora/README": {
+      "bytes": 1670,
+      "sha256": "1a4935489771b58516f263c3fb521a61ea6611b0d4304a5c8eb9d1dd4ea66950"
+    },
+    "microclimate/defrenne_2019_Data.csv": {
+      "bytes": 120515,
+      "sha256": "742a0cca09d0322aa34d163246df7019da130f386853b66cc8d7f582decb6b12"
+    },
+    "microclimate/niether_2018_cocoa_microclimate.zip": {
+      "bytes": 2107005,
+      "sha256": "4a1b83c44f67445fff8085ab8e3999c0c7645f8a3b96411394e3c43e16098ea1"
+    }
+  }
+}
